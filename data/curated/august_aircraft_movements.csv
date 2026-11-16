@@ -1,0 +1,200 @@
+month,metric,traffic_type,airport_name,airport_category,current_year,current_value,comparison_year,comparison_value,reported_yoy_change_pct,ytd_current_value,ytd_comparison_value,source_file,source_page
+August,aircraft_movements,international,AMRITSAR,International Airports,2026,401,2025,472,-15.0,1891,2437,Aug2k26Annex2.pdf,1
+August,aircraft_movements,international,AYODHYA,International Airports,2026,0,2025,0,,0,0,Aug2k26Annex2.pdf,1
+August,aircraft_movements,international,BHUBANESWAR,International Airports,2026,3,2025,93,-96.8,280,386,Aug2k26Annex2.pdf,1
+August,aircraft_movements,international,CHENNAI,International Airports,2026,3302,2025,3593,-8.1,16228,17671,Aug2k26Annex2.pdf,1
+August,aircraft_movements,international,COIMBATORE,International Airports,2026,140,2025,185,-24.3,579,882,Aug2k26Annex2.pdf,1
+August,aircraft_movements,international,IMPHAL,International Airports,2026,0,2025,0,,0,0,Aug2k26Annex2.pdf,1
+August,aircraft_movements,international,GOA (DABOLIM),International Airports,2026,62,2025,112,-44.6,250,530,Aug2k26Annex2.pdf,1
+August,aircraft_movements,international,KOLKATA,International Airports,2026,1434,2025,1388,3.3,7681,7383,Aug2k26Annex2.pdf,1
+August,aircraft_movements,international,KOZHIKODE,International Airports,2026,1669,2025,1746,-4.4,6729,8410,Aug2k26Annex2.pdf,1
+August,aircraft_movements,international,KUSHINAGAR,International Airports,2026,0,2025,0,,0,0,Aug2k26Annex2.pdf,1
+August,aircraft_movements,international,MADURAI,International Airports,2026,76,2025,139,-45.3,244,628,Aug2k26Annex2.pdf,1
+August,aircraft_movements,international,PORT BLAIR,International Airports,2026,0,2025,0,,0,10,Aug2k26Annex2.pdf,1
+August,aircraft_movements,international,RAJKOT (HIRASAR),International Airports,2026,0,2025,0,,1,0,Aug2k26Annex2.pdf,1
+August,aircraft_movements,international,SRINAGAR,International Airports,2026,0,2025,0,,27,32,Aug2k26Annex2.pdf,1
+August,aircraft_movements,international,SURAT,International Airports,2026,50,2025,125,-60.0,139,606,Aug2k26Annex2.pdf,1
+August,aircraft_movements,international,TIRUCHIRAPPALLI,International Airports,2026,665,2025,818,-18.7,3055,4263,Aug2k26Annex2.pdf,1
+August,aircraft_movements,international,TIRUPATI,International Airports,2026,1,2025,0,,49,1,Aug2k26Annex2.pdf,1
+August,aircraft_movements,international,VARANASI,International Airports,2026,84,2025,92,-8.7,369,438,Aug2k26Annex2.pdf,1
+August,aircraft_movements,international,VIJAYAWADA,International Airports,2026,45,2025,18,,166,77,Aug2k26Annex2.pdf,1
+August,aircraft_movements,international,AHMEDABAD,Ppp International,2026,1059,2025,1392,-23.9,5230,6980,Aug2k26Annex2.pdf,1
+August,aircraft_movements,international,GUWAHATI,Ppp International,2026,92,2025,78,17.9,476,384,Aug2k26Annex2.pdf,1
+August,aircraft_movements,international,JAIPUR,Ppp International,2026,272,2025,391,-30.4,1133,1987,Aug2k26Annex2.pdf,1
+August,aircraft_movements,international,LUCKNOW,Ppp International,2026,535,2025,576,-7.1,2520,2954,Aug2k26Annex2.pdf,1
+August,aircraft_movements,international,MANGALURU,Ppp International,2026,427,2025,379,12.7,1564,1864,Aug2k26Annex2.pdf,1
+August,aircraft_movements,international,THIRUVANANTHAPURAM,Ppp International,2026,1378,2025,1367,0.8,5983,6476,Aug2k26Annex2.pdf,1
+August,aircraft_movements,international,BENGALURU (BIAL),International Airports,2026,3803,2025,3523,7.9,17506,17585,Aug2k26Annex2.pdf,1
+August,aircraft_movements,international,DELHI (DIAL),International Airports,2026,9851,2025,9432,4.4,49756,47462,Aug2k26Annex2.pdf,1
+August,aircraft_movements,international,HYDERABAD (GHIAL),International Airports,2026,2730,2025,2834,-3.7,12504,13545,Aug2k26Annex2.pdf,1
+August,aircraft_movements,international,KANNUR (KIAL),International Airports,2026,561,2025,676,-17.0,1810,3347,Aug2k26Annex2.pdf,1
+August,aircraft_movements,international,KOCHI,International Airports,2026,2863,2025,2880,-0.6,11995,13782,Aug2k26Annex2.pdf,1
+August,aircraft_movements,international,MUMBAI (MIAL),International Airports,2026,7373,2025,7909,-6.8,34916,37911,Aug2k26Annex2.pdf,1
+August,aircraft_movements,international,NAGPUR,International Airports,2026,62,2025,64,-3.1,277,359,Aug2k26Annex2.pdf,1
+August,aircraft_movements,international,GOA (MOPA),St Govt/Pvt International,2026,106,2025,137,-22.6,542,865,Aug2k26Annex2.pdf,1
+August,aircraft_movements,international,NAVI MUMBAI (NMIAL),St Govt/Pvt International,2026,66,2025,0,,77,0,Aug2k26Annex2.pdf,1
+August,aircraft_movements,international,NOIDA (NIAL),St Govt/Pvt International,2026,0,2025,0,,0,0,Aug2k26Annex2.pdf,1
+August,aircraft_movements,international,SHIRDI,St Govt/Pvt International,2026,0,2025,0,,0,0,Aug2k26Annex2.pdf,1
+August,aircraft_movements,international,VISAKHAPATNAM (GVIAL),St Govt/Pvt International,2026,50,2025,72,-30.6,168,323,Aug2k26Annex2.pdf,1
+August,aircraft_movements,international,AGARTALA,Custom Airports,2026,0,2025,0,,0,0,Aug2k26Annex2.pdf,1
+August,aircraft_movements,international,AURANGABAD,Custom Airports,2026,0,2025,0,,0,0,Aug2k26Annex2.pdf,1
+August,aircraft_movements,international,BAGDOGRA,Custom Airports,2026,34,2025,48,-29.2,177,252,Aug2k26Annex2.pdf,1
+August,aircraft_movements,international,BHOPAL,Custom Airports,2026,2,2025,0,,5,13,Aug2k26Annex2.pdf,1
+August,aircraft_movements,international,CHANDIGARH,Custom Airports,2026,88,2025,88,,190,412,Aug2k26Annex2.pdf,1
+August,aircraft_movements,international,GAYA,Custom Airports,2026,0,2025,0,,20,32,Aug2k26Annex2.pdf,1
+August,aircraft_movements,international,INDORE,Custom Airports,2026,38,2025,36,5.6,66,164,Aug2k26Annex2.pdf,1
+August,aircraft_movements,international,PUNE,Custom Airports,2026,233,2025,212,9.9,707,1093,Aug2k26Annex2.pdf,1
+August,aircraft_movements,international,PATNA,Custom Airports,2026,0,2025,0,,0,0,Aug2k26Annex2.pdf,1
+August,aircraft_movements,international,VADODARA,Custom Airports,2026,3,2025,1,,5,2,Aug2k26Annex2.pdf,1
+August,aircraft_movements,international,AGRA,Domestic Airports,2026,0,2025,0,,1,6,Aug2k26Annex2.pdf,1
+August,aircraft_movements,international,BHAVNAGAR,Domestic Airports,2026,0,2025,2,,0,4,Aug2k26Annex2.pdf,1
+August,aircraft_movements,international,UDAIPUR,Domestic Airports,2026,0,2025,2,,2,2,Aug2k26Annex2.pdf,1
+August,aircraft_movements,international,NASIK (HAL OZAR),St Govt/Pvt Airports,2026,80,2025,64,25.0,516,415,Aug2k26Annex2.pdf,1
+August,aircraft_movements,domestic,AMRITSAR,International Airports,2026,1046,2025,986,6.1,5273,5153,Aug2k26Annex2.pdf,2
+August,aircraft_movements,domestic,AYODHYA,International Airports,2026,240,2025,366,-34.4,1474,2465,Aug2k26Annex2.pdf,2
+August,aircraft_movements,domestic,BHUBANESWAR,International Airports,2026,2452,2025,3015,-18.7,13463,16555,Aug2k26Annex2.pdf,2
+August,aircraft_movements,domestic,CHENNAI,International Airports,2026,7952,2025,9625,-17.4,43163,50262,Aug2k26Annex2.pdf,2
+August,aircraft_movements,domestic,COIMBATORE,International Airports,2026,1558,2025,1624,-4.1,8403,8986,Aug2k26Annex2.pdf,2
+August,aircraft_movements,domestic,GOA (DABOLIM),International Airports,2026,2629,2025,2752,-4.5,13936,15055,Aug2k26Annex2.pdf,2
+August,aircraft_movements,domestic,IMPHAL,International Airports,2026,762,2025,796,-4.3,3837,4640,Aug2k26Annex2.pdf,2
+August,aircraft_movements,domestic,KOLKATA,International Airports,2026,8375,2025,9725,-13.9,46084,50991,Aug2k26Annex2.pdf,2
+August,aircraft_movements,domestic,KOZHIKODE,International Airports,2026,480,2025,525,-8.6,2585,2901,Aug2k26Annex2.pdf,2
+August,aircraft_movements,domestic,KUSHINAGAR,International Airports,2026,0,2025,0,,0,6,Aug2k26Annex2.pdf,2
+August,aircraft_movements,domestic,MADURAI,International Airports,2026,602,2025,978,-38.4,4504,5426,Aug2k26Annex2.pdf,2
+August,aircraft_movements,domestic,PORT BLAIR,International Airports,2026,644,2025,1088,-40.8,4263,5332,Aug2k26Annex2.pdf,2
+August,aircraft_movements,domestic,RAJKOT (HIRASAR),International Airports,2026,796,2025,536,48.5,4140,2869,Aug2k26Annex2.pdf,2
+August,aircraft_movements,domestic,SRINAGAR,International Airports,2026,1638,2025,1808,-9.4,9845,9396,Aug2k26Annex2.pdf,2
+August,aircraft_movements,domestic,SURAT,International Airports,2026,1200,2025,1390,-13.7,6556,6772,Aug2k26Annex2.pdf,2
+August,aircraft_movements,domestic,TIRUCHIRAPPALLI,International Airports,2026,704,2025,885,-20.5,3588,4364,Aug2k26Annex2.pdf,2
+August,aircraft_movements,domestic,TIRUPATI,International Airports,2026,585,2025,1186,-50.7,3683,5786,Aug2k26Annex2.pdf,2
+August,aircraft_movements,domestic,VARANASI,International Airports,2026,1658,2025,2056,-19.4,9195,10884,Aug2k26Annex2.pdf,2
+August,aircraft_movements,domestic,VIJAYAWADA,International Airports,2026,1425,2025,1438,-0.9,7307,7232,Aug2k26Annex2.pdf,2
+August,aircraft_movements,domestic,AHMEDABAD,Ppp International,2026,5676,2025,6686,-15.1,32822,35287,Aug2k26Annex2.pdf,2
+August,aircraft_movements,domestic,GUWAHATI,Ppp International,2026,3304,2025,3730,-11.4,17520,19865,Aug2k26Annex2.pdf,2
+August,aircraft_movements,domestic,JAIPUR,Ppp International,2026,2549,2025,2920,-12.7,13862,14056,Aug2k26Annex2.pdf,2
+August,aircraft_movements,domestic,LUCKNOW,Ppp International,2026,2532,2025,2635,-3.9,14491,13605,Aug2k26Annex2.pdf,2
+August,aircraft_movements,domestic,MANGALURU,Ppp International,2026,858,2025,1111,-22.8,5169,5853,Aug2k26Annex2.pdf,2
+August,aircraft_movements,domestic,THIRUVANANTHAPURAM,Ppp International,2026,1208,2025,1186,1.9,5819,6314,Aug2k26Annex2.pdf,2
+August,aircraft_movements,domestic,BENGALURU (BIAL),International Airports,2026,17593,2025,18911,-7.0,95158,99139,Aug2k26Annex2.pdf,2
+August,aircraft_movements,domestic,DELHI (DIAL),International Airports,2026,30309,2025,26619,13.9,152683,141113,Aug2k26Annex2.pdf,2
+August,aircraft_movements,domestic,HYDERABAD (GHIAL),International Airports,2026,12082,2025,14411,-16.2,65163,76564,Aug2k26Annex2.pdf,2
+August,aircraft_movements,domestic,KANNUR (KIAL),International Airports,2026,315,2025,456,-30.9,1831,2357,Aug2k26Annex2.pdf,2
+August,aircraft_movements,domestic,KOCHI,International Airports,2026,3453,2025,3193,8.1,16431,16785,Aug2k26Annex2.pdf,2
+August,aircraft_movements,domestic,MUMBAI (MIAL),International Airports,2026,18644,2025,19509,-4.4,93884,98991,Aug2k26Annex2.pdf,2
+August,aircraft_movements,domestic,NAGPUR,International Airports,2026,1849,2025,1674,10.5,9677,8989,Aug2k26Annex2.pdf,2
+August,aircraft_movements,domestic,GOA (MOPA),St Govt/Pvt International,2026,2128,2025,2669,-20.3,11483,13362,Aug2k26Annex2.pdf,2
+August,aircraft_movements,domestic,NAVI MUMBAI (NMIAL),St Govt/Pvt International,2026,2981,2025,0,,18495,0,Aug2k26Annex2.pdf,2
+August,aircraft_movements,domestic,NOIDA (NIAL),St Govt/Pvt International,2026,1002,2025,0,,2255,0,Aug2k26Annex2.pdf,2
+August,aircraft_movements,domestic,SHIRDI,St Govt/Pvt International,2026,284,2025,417,-31.9,1385,2268,Aug2k26Annex2.pdf,2
+August,aircraft_movements,domestic,VISAKHAPATNAM (GVIAL),St Govt/Pvt International,2026,1577,2025,1806,-12.7,8123,8922,Aug2k26Annex2.pdf,2
+August,aircraft_movements,domestic,AGARTALA,Custom Airports,2026,792,2025,918,-13.7,4536,4847,Aug2k26Annex2.pdf,2
+August,aircraft_movements,domestic,AURANGABAD,Custom Airports,2026,429,2025,408,5.1,2274,2147,Aug2k26Annex2.pdf,2
+August,aircraft_movements,domestic,BAGDOGRA,Custom Airports,2026,1640,2025,1692,-3.1,10603,9848,Aug2k26Annex2.pdf,2
+August,aircraft_movements,domestic,BHOPAL,Custom Airports,2026,1118,2025,1037,7.8,5578,5961,Aug2k26Annex2.pdf,2
+August,aircraft_movements,domestic,CHANDIGARH,Custom Airports,2026,2042,2025,2000,2.1,11428,10468,Aug2k26Annex2.pdf,2
+August,aircraft_movements,domestic,GAYA,Custom Airports,2026,92,2025,134,-31.3,583,648,Aug2k26Annex2.pdf,2
+August,aircraft_movements,domestic,INDORE,Custom Airports,2026,2361,2025,2526,-6.5,12346,13858,Aug2k26Annex2.pdf,2
+August,aircraft_movements,domestic,PATNA,Custom Airports,2026,2216,2025,2487,-10.9,11576,13026,Aug2k26Annex2.pdf,2
+August,aircraft_movements,domestic,PUNE,Custom Airports,2026,6306,2025,5870,7.4,30537,29154,Aug2k26Annex2.pdf,2
+August,aircraft_movements,domestic,VADODARA,Custom Airports,2026,616,2025,650,-5.2,3424,3327,Aug2k26Annex2.pdf,2
+August,aircraft_movements,domestic,ADAMPUR (JALANDHAR),Domestic Airports,2026,124,2025,98,26.5,604,388,Aug2k26Annex2.pdf,2
+August,aircraft_movements,domestic,AGATTI,Domestic Airports,2026,472,2025,314,50.3,2056,1520,Aug2k26Annex2.pdf,2
+August,aircraft_movements,domestic,AGRA,Domestic Airports,2026,74,2025,168,-56.0,554,890,Aug2k26Annex2.pdf,2
+August,aircraft_movements,domestic,BARAPANI (SHILLONG),Domestic Airports,2026,108,2025,118,-8.5,640,672,Aug2k26Annex2.pdf,2
+August,aircraft_movements,domestic,BAREILLY,Domestic Airports,2026,130,2025,62,,436,316,Aug2k26Annex2.pdf,2
+August,aircraft_movements,domestic,BELAGAVI,Domestic Airports,2026,257,2025,328,-21.6,1734,1838,Aug2k26Annex2.pdf,2
+August,aircraft_movements,domestic,BHATINDA,Domestic Airports,2026,42,2025,53,-20.8,174,413,Aug2k26Annex2.pdf,2
+August,aircraft_movements,domestic,BHAVNAGAR,Domestic Airports,2026,160,2025,93,72.0,863,667,Aug2k26Annex2.pdf,2
+August,aircraft_movements,domestic,BHUJ,Domestic Airports,2026,184,2025,146,26.0,976,872,Aug2k26Annex2.pdf,3
+August,aircraft_movements,domestic,BHUNTAR (KULLU MANALI),Domestic Airports,2026,98,2025,22,,523,352,Aug2k26Annex2.pdf,3
+August,aircraft_movements,domestic,BIKANER,Domestic Airports,2026,84,2025,68,23.5,400,362,Aug2k26Annex2.pdf,3
+August,aircraft_movements,domestic,COOCHBEHER,Domestic Airports,2026,0,2025,62,,12,302,Aug2k26Annex2.pdf,3
+August,aircraft_movements,domestic,CUDDAPAH,Domestic Airports,2026,80,2025,140,-42.9,535,674,Aug2k26Annex2.pdf,3
+August,aircraft_movements,domestic,DAMAN,Domestic Airports,2026,32,2025,0,,38,0,Aug2k26Annex2.pdf,3
+August,aircraft_movements,domestic,DARBHANGA,Domestic Airports,2026,298,2025,446,-33.2,1958,2160,Aug2k26Annex2.pdf,3
+August,aircraft_movements,domestic,DEHRADUN,Domestic Airports,2026,1172,2025,1154,1.6,7124,7537,Aug2k26Annex2.pdf,3
+August,aircraft_movements,domestic,DEOGHAR,Domestic Airports,2026,239,2025,226,5.8,1072,1210,Aug2k26Annex2.pdf,3
+August,aircraft_movements,domestic,DIMAPUR,Domestic Airports,2026,316,2025,342,-7.6,1963,1714,Aug2k26Annex2.pdf,3
+August,aircraft_movements,domestic,DIU,Domestic Airports,2026,374,2025,264,41.7,1709,1380,Aug2k26Annex2.pdf,3
+August,aircraft_movements,domestic,GAGGAL (KANGRA),Domestic Airports,2026,242,2025,146,65.8,1508,1320,Aug2k26Annex2.pdf,3
+August,aircraft_movements,domestic,GONDIA,Domestic Airports,2026,8,2025,30,-73.3,94,269,Aug2k26Annex2.pdf,3
+August,aircraft_movements,domestic,GORAKHPUR,Domestic Airports,2026,502,2025,534,-6.0,2940,2944,Aug2k26Annex2.pdf,3
+August,aircraft_movements,domestic,GWALIOR,Domestic Airports,2026,116,2025,170,-31.8,686,1014,Aug2k26Annex2.pdf,3
+August,aircraft_movements,domestic,HINDON,Domestic Airports,2026,358,2025,1168,-69.3,1954,4044,Aug2k26Annex2.pdf,3
+August,aircraft_movements,domestic,HUBBALI,Domestic Airports,2026,441,2025,303,45.5,2392,1738,Aug2k26Annex2.pdf,3
+August,aircraft_movements,domestic,HYDERABAD (BEGUMPET),Domestic Airports,2026,271,2025,176,54.0,1292,1180,Aug2k26Annex2.pdf,3
+August,aircraft_movements,domestic,ITANAGAR (HOLONGI),Domestic Airports,2026,146,2025,152,-3.9,862,778,Aug2k26Annex2.pdf,3
+August,aircraft_movements,domestic,JABALPUR,Domestic Airports,2026,370,2025,424,-12.7,2085,2385,Aug2k26Annex2.pdf,3
+August,aircraft_movements,domestic,JAISALMER,Domestic Airports,2026,10,2025,12,-16.7,76,42,Aug2k26Annex2.pdf,3
+August,aircraft_movements,domestic,JALGAON,Domestic Airports,2026,280,2025,212,32.1,1328,1116,Aug2k26Annex2.pdf,3
+August,aircraft_movements,domestic,JAMMU,Domestic Airports,2026,814,2025,838,-2.9,5125,4504,Aug2k26Annex2.pdf,3
+August,aircraft_movements,domestic,JAMNAGAR,Domestic Airports,2026,362,2025,180,,2057,799,Aug2k26Annex2.pdf,3
+August,aircraft_movements,domestic,JHARSUGUDA,Domestic Airports,2026,203,2025,338,-39.9,1341,1836,Aug2k26Annex2.pdf,3
+August,aircraft_movements,domestic,JODHPUR,Domestic Airports,2026,461,2025,414,11.4,1868,2372,Aug2k26Annex2.pdf,3
+August,aircraft_movements,domestic,JORHAT,Domestic Airports,2026,98,2025,127,-22.8,626,585,Aug2k26Annex2.pdf,3
+August,aircraft_movements,domestic,JUHU,Domestic Airports,2026,1826,2025,1595,14.5,8489,8770,Aug2k26Annex2.pdf,3
+August,aircraft_movements,domestic,KALABURAGI (GULBARGA),Domestic Airports,2026,70,2025,62,12.9,206,332,Aug2k26Annex2.pdf,3
+August,aircraft_movements,domestic,KANDLA,Domestic Airports,2026,4,2025,40,-90.0,48,202,Aug2k26Annex2.pdf,3
+August,aircraft_movements,domestic,KANPUR (CHAKERI),Domestic Airports,2026,158,2025,170,-7.1,901,1010,Aug2k26Annex2.pdf,3
+August,aircraft_movements,domestic,KANPUR (CIVIL),Domestic Airports,2026,0,2025,0,,0,0,Aug2k26Annex2.pdf,3
+August,aircraft_movements,domestic,KESHOD (JUNAGARH),Domestic Airports,2026,34,2025,0,,154,128,Aug2k26Annex2.pdf,3
+August,aircraft_movements,domestic,KHAJURAHO,Domestic Airports,2026,13,2025,64,-79.7,174,198,Aug2k26Annex2.pdf,3
+August,aircraft_movements,domestic,KISHANGARH,Domestic Airports,2026,173,2025,267,-35.2,1029,1154,Aug2k26Annex2.pdf,3
+August,aircraft_movements,domestic,KOLHAPUR,Domestic Airports,2026,352,2025,240,46.7,1688,1398,Aug2k26Annex2.pdf,3
+August,aircraft_movements,domestic,KOTA,Domestic Airports,2026,4,2025,2,,42,10,Aug2k26Annex2.pdf,3
+August,aircraft_movements,domestic,LAKHIMPUR (LILABARI),Domestic Airports,2026,38,2025,16,,171,112,Aug2k26Annex2.pdf,3
+August,aircraft_movements,domestic,LEH,Domestic Airports,2026,1012,2025,852,18.8,4948,4172,Aug2k26Annex2.pdf,3
+August,aircraft_movements,domestic,LUDHIANA (HALWARA),Domestic Airports,2026,124,2025,17,,432,185,Aug2k26Annex2.pdf,3
+August,aircraft_movements,domestic,MOHANBARI (DIBRUGARH),Domestic Airports,2026,604,2025,526,14.8,3030,2685,Aug2k26Annex2.pdf,3
+August,aircraft_movements,domestic,MORADABAD,Domestic Airports,2026,2,2025,0,,8,6,Aug2k26Annex2.pdf,3
+August,aircraft_movements,domestic,MYSURU,Domestic Airports,2026,148,2025,118,25.4,711,664,Aug2k26Annex2.pdf,3
+August,aircraft_movements,domestic,PAKYONG,Domestic Airports,2026,0,2025,0,,0,0,Aug2k26Annex2.pdf,3
+August,aircraft_movements,domestic,PANTNAGAR,Domestic Airports,2026,126,2025,84,50.0,750,604,Aug2k26Annex2.pdf,3
+August,aircraft_movements,domestic,PATHANKOT,Domestic Airports,2026,0,2025,0,,0,0,Aug2k26Annex2.pdf,3
+August,aircraft_movements,domestic,PORBANDAR,Domestic Airports,2026,32,2025,22,45.5,106,100,Aug2k26Annex2.pdf,3
+August,aircraft_movements,domestic,PRAYAGRAJ,Domestic Airports,2026,188,2025,295,-36.3,1187,1688,Aug2k26Annex2.pdf,3
+August,aircraft_movements,domestic,PUDUCHERRY,Domestic Airports,2026,124,2025,122,1.6,696,615,Aug2k26Annex2.pdf,3
+August,aircraft_movements,domestic,PURNEA,Domestic Airports,2026,311,2025,0,,1499,0,Aug2k26Annex2.pdf,3
+August,aircraft_movements,domestic,RAIPUR,Domestic Airports,2026,1671,2025,1647,1.5,8690,9196,Aug2k26Annex2.pdf,3
+August,aircraft_movements,domestic,RAJAHMUNDRY,Domestic Airports,2026,692,2025,698,-0.9,3744,3500,Aug2k26Annex2.pdf,3
+August,aircraft_movements,domestic,RANCHI,Domestic Airports,2026,1355,2025,1535,-11.7,7486,7870,Aug2k26Annex2.pdf,3
+August,aircraft_movements,domestic,REWA,Domestic Airports,2026,176,2025,74,,730,430,Aug2k26Annex2.pdf,3
+August,aircraft_movements,domestic,RUPSI,Domestic Airports,2026,42,2025,10,,114,78,Aug2k26Annex2.pdf,3
+August,aircraft_movements,domestic,SAFDARJUNG,Domestic Airports,2026,5,2025,8,-37.5,43,29,Aug2k26Annex2.pdf,3
+August,aircraft_movements,domestic,SALEM,Domestic Airports,2026,258,2025,192,34.4,1276,1072,Aug2k26Annex2.pdf,3
+August,aircraft_movements,domestic,SATNA,Domestic Airports,2026,0,2025,0,,0,0,Aug2k26Annex2.pdf,3
+August,aircraft_movements,domestic,SHIMLA,Domestic Airports,2026,14,2025,24,-41.7,194,326,Aug2k26Annex2.pdf,3
+August,aircraft_movements,domestic,SHOLAPUR,Domestic Airports,2026,31,2025,46,-32.6,417,150,Aug2k26Annex2.pdf,3
+August,aircraft_movements,domestic,SILCHAR,Domestic Airports,2026,248,2025,207,19.8,1298,1223,Aug2k26Annex2.pdf,3
+August,aircraft_movements,domestic,TEZPUR,Domestic Airports,2026,0,2025,0,,0,0,Aug2k26Annex2.pdf,3
+August,aircraft_movements,domestic,TEZU,Domestic Airports,2026,32,2025,18,77.8,148,208,Aug2k26Annex2.pdf,3
+August,aircraft_movements,domestic,TUTICORIN,Domestic Airports,2026,311,2025,422,-26.3,1615,2086,Aug2k26Annex2.pdf,3
+August,aircraft_movements,domestic,UDAIPUR,Domestic Airports,2026,917,2025,791,15.9,4420,4181,Aug2k26Annex2.pdf,3
+August,aircraft_movements,domestic,AIZAWL(LENGPUI),St Govt/Pvt Airports,2026,286,2025,281,1.8,1440,1621,Aug2k26Annex2.pdf,3
+August,aircraft_movements,domestic,ALIGARH,St Govt/Pvt Airports,2026,2,2025,4,-50.0,2,17,Aug2k26Annex2.pdf,3
+August,aircraft_movements,domestic,AMBIKAPUR,St Govt/Pvt Airports,2026,30,2025,0,,184,171,Aug2k26Annex2.pdf,4
+August,aircraft_movements,domestic,AMRAVATI,St Govt/Pvt Airports,2026,46,2025,16,,186,110,Aug2k26Annex2.pdf,4
+August,aircraft_movements,domestic,AZAMGARH,St Govt/Pvt Airports,2026,0,2025,0,,0,0,Aug2k26Annex2.pdf,4
+August,aircraft_movements,domestic,BENGALURU (HAL),St Govt/Pvt Airports,2026,477,2025,474,0.6,2126,1814,Aug2k26Annex2.pdf,4
+August,aircraft_movements,domestic,BIDAR,St Govt/Pvt Airports,2026,48,2025,62,-22.6,200,274,Aug2k26Annex2.pdf,4
+August,aircraft_movements,domestic,BILASPUR,St Govt/Pvt Airports,2026,55,2025,86,-36.0,277,504,Aug2k26Annex2.pdf,4
+August,aircraft_movements,domestic,CHITRAKOOT,St Govt/Pvt Airports,2026,0,2025,4,,2,10,Aug2k26Annex2.pdf,4
+August,aircraft_movements,domestic,DATIA,St Govt/Pvt Airports,2026,0,2025,64,,0,170,Aug2k26Annex2.pdf,4
+August,aircraft_movements,domestic,DURGAPUR,St Govt/Pvt Airports,2026,234,2025,346,-32.4,1420,1934,Aug2k26Annex2.pdf,4
+August,aircraft_movements,domestic,HISAR,St Govt/Pvt Airports,2026,60,2025,50,20.0,299,196,Aug2k26Annex2.pdf,4
+August,aircraft_movements,domestic,JAGDALPUR,St Govt/Pvt Airports,2026,138,2025,118,16.9,647,574,Aug2k26Annex2.pdf,4
+August,aircraft_movements,domestic,JAMSHEDPUR,St Govt/Pvt Airports,2026,52,2025,144,-63.9,263,638,Aug2k26Annex2.pdf,4
+August,aircraft_movements,domestic,JEYPORE,St Govt/Pvt Airports,2026,168,2025,160,5.0,866,843,Aug2k26Annex2.pdf,4
+August,aircraft_movements,domestic,KURNOOL,St Govt/Pvt Airports,2026,88,2025,82,7.3,466,474,Aug2k26Annex2.pdf,4
+August,aircraft_movements,domestic,MUNDRA,St Govt/Pvt Airports,2026,530,2025,364,45.6,2498,1882,Aug2k26Annex2.pdf,4
+August,aircraft_movements,domestic,NANDED,St Govt/Pvt Airports,2026,346,2025,168,,1794,1098,Aug2k26Annex2.pdf,4
+August,aircraft_movements,domestic,NASIK (HAL OZAR),St Govt/Pvt Airports,2026,253,2025,266,-4.9,1481,1552,Aug2k26Annex2.pdf,4
+August,aircraft_movements,domestic,PASIGHAT,St Govt/Pvt Airports,2026,6,2025,0,,32,10,Aug2k26Annex2.pdf,4
+August,aircraft_movements,domestic,PITHORAGARH,St Govt/Pvt Airports,2026,140,2025,152,-7.9,1214,1210,Aug2k26Annex2.pdf,4
+August,aircraft_movements,domestic,ROURKELA,St Govt/Pvt Airports,2026,64,2025,2,,270,220,Aug2k26Annex2.pdf,4
+August,aircraft_movements,domestic,SHIVAMOGGA,St Govt/Pvt Airports,2026,116,2025,287,-59.6,1050,1400,Aug2k26Annex2.pdf,4
+August,aircraft_movements,domestic,SHRAVASTI,St Govt/Pvt Airports,2026,0,2025,0,,0,0,Aug2k26Annex2.pdf,4
+August,aircraft_movements,domestic,SINDHUDURG,St Govt/Pvt Airports,2026,186,2025,134,38.8,912,458,Aug2k26Annex2.pdf,4
+August,aircraft_movements,domestic,UTKELA,St Govt/Pvt Airports,2026,120,2025,80,50.0,532,416,Aug2k26Annex2.pdf,4
+August,aircraft_movements,domestic,VIJAYANAGAR,St Govt/Pvt Airports,2026,100,2025,35,,511,265,Aug2k26Annex2.pdf,4
+August,aircraft_movements,domestic,ZIRO,St Govt/Pvt Airports,2026,0,2025,18,,0,78,Aug2k26Annex2.pdf,4

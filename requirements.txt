@@ -1,0 +1,1 @@
+pandas>=2.0\npdfplumber>=0.10\nmatplotlib>=3.7\n

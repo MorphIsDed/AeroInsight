@@ -1,0 +1,9 @@
+month,metric,traffic_type,source_2026,extracted_2026,source_2025,extracted_2025,match_2026,match_2025,airport_rows
+August,passengers,international,6405454,6405454,6673252,6673252,True,True,51
+August,passengers,domestic,24607914,24607914,26179952,26179952,True,True,148
+September,passengers,international,6103919,6103919,6371906,6371906,True,True,51
+September,passengers,domestic,23995887,23995887,25612271,25612271,True,True,148
+August,aircraft_movements,international,39638,39638,40944,40944,True,True,51
+August,aircraft_movements,domestic,184268,184268,189323,189323,True,True,148
+September,aircraft_movements,international,39423,39423,39542,39542,True,True,51
+September,aircraft_movements,domestic,176879,176879,191695,191695,True,True,148
