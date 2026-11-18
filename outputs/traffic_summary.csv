@@ -1,9 +1,0 @@
-month,metric,traffic_type,current_2026,comparison_2025,airport_rows
-August,aircraft_movements,domestic,184268,189323,148
-August,aircraft_movements,international,39638,40944,51
-August,passengers,domestic,24607914,26179952,148
-August,passengers,international,6405454,6673252,51
-September,aircraft_movements,domestic,176879,191695,148
-September,aircraft_movements,international,39423,39542,51
-September,passengers,domestic,23995887,25612271,148
-September,passengers,international,6103919,6371906,51
