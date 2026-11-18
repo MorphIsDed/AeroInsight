@@ -18,6 +18,10 @@ FILES = {
 
 def grand_total(pdf_path, page_index):
     with pdfplumber.open(pdf_path) as pdf:
+        if page_index < 0 or page_index >= len(pdf.pages):
+            raise ValueError(
+                f"PDF has {len(pdf.pages)} pages; page {page_index + 1} is required: {pdf_path.name}"
+            )
         text = pdf.pages[page_index].extract_text() or ""
     matches = [line for line in text.splitlines() if "Grand Total" in line]
     if not matches:
@@ -34,6 +38,8 @@ def main():
         for traffic_type, page_index in [("international",0),("domestic",3)]:
             expected_2026, expected_2025 = grand_total(RAW/filename,page_index)
             rows = data[(data.month==month)&(data.metric==metric)&(data.traffic_type==traffic_type)]
+            if rows.empty:
+                raise ValueError(f"No extracted rows found for {month} {metric} {traffic_type}")
             actual_2026 = int(rows.current_value.sum())
             actual_2025 = int(rows.comparison_value.sum())
             results.append({

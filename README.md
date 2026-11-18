@@ -19,12 +19,20 @@ python -m pip install -r requirements.txt
 python run_pipeline.py
 ```
 
+The pipeline preserves the source PDFs in `data/raw/`. Once every stage succeeds, it removes obsolete generated report CSVs that are no longer produced by the pipeline; current outputs and documentation are preserved.
+
 The pipeline:
 1. Extracts airport rows from the original PDFs using `pdfplumber` and pandas.
 2. Writes per-annexure CSVs and a merged curated CSV.
 3. Reconciles each extracted traffic section with the Grand Total printed in the AAI PDFs.
 4. Rebuilds `aeroinsight.db` with primary-key and foreign-key constraints.
 5. Executes analysis queries and regenerates CSV result tables and charts.
+
+Run the focused project checks with:
+
+```bash
+python -m unittest discover -s tests -v
+```
 
 ## Folder guide
 - `data/raw/` — original PDFs, preserved unchanged
