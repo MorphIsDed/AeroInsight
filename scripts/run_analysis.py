@@ -10,12 +10,18 @@ OUT.mkdir(exist_ok=True)
 CHARTS.mkdir(exist_ok=True)
 DB = ROOT / "aeroinsight.db"
 
+
 def query(con, sql):
+    """Execute a SQL query and return its rows as a pandas DataFrame."""
     return pd.read_sql_query(sql, con)
 
+
 def main():
+    """Export analysis tables, database checks, and charts from SQLite."""
     con = sqlite3.connect(DB)
     con.execute("PRAGMA foreign_keys=ON")
+    # Each query produces one named CSV; aggregate rates are calculated from
+    # summed counts rather than averaging airport-level percentages.
     queries = {
       "monthly_totals": """
         SELECT month, traffic_type,
@@ -69,7 +75,7 @@ def main():
     }
     for name, sql in queries.items():
         query(con, sql).to_csv(OUT / f"{name}.csv", index=False)
-    # Overall month totals and chart
+    # Overall monthly totals are used for the month comparison report and chart.
     monthly = query(con, """
       SELECT month,SUM(passengers_2026) passengers_2026,SUM(movements_2026) movements_2026
       FROM monthly_traffic GROUP BY month
@@ -83,7 +89,7 @@ def main():
       FROM monthly_traffic GROUP BY month,traffic_type
       ORDER BY CASE month WHEN 'August' THEN 1 ELSE 2 END,traffic_type
     """)
-    # QA integrity output
+    # Record database-level checks alongside the analytical reports.
     fk = con.execute("PRAGMA foreign_key_check").fetchall()
     duplicate_count = con.execute("""
       SELECT COUNT(*) FROM (
@@ -101,6 +107,7 @@ def main():
     qa.to_csv(OUT / "database_quality_checks.csv", index=False)
     con.close()
 
+    # Plot passenger mix by traffic type for each month.
     piv = mix.pivot(index="month",columns="traffic_type",values="passengers").fillna(0)
     ax = piv.plot(kind="bar",stacked=True)
     ax.set_title("Passenger traffic by month and traffic type (2026)")
@@ -108,6 +115,7 @@ def main():
     plt.xticks(rotation=0); plt.tight_layout()
     plt.savefig(CHARTS / "passenger_traffic_mix.png",dpi=180); plt.close()
 
+    # Sort ascending so the largest airport appears at the top of each bar chart.
     ax = top_p.sort_values("passengers_2026").plot.barh(x="airport_name",y="passengers_2026",legend=False)
     ax.set_title("Top 10 airports by passengers (August + September 2026)")
     ax.set_xlabel("Passengers"); ax.set_ylabel("Airport")
@@ -118,6 +126,7 @@ def main():
     ax.set_xlabel("Aircraft movements"); ax.set_ylabel("Airport")
     plt.tight_layout(); plt.savefig(CHARTS / "top10_movements.png",dpi=180); plt.close()
 
+    # Show passenger and movement volumes as separate month-by-month panels.
     monthly_indexed = monthly.set_index("month")
     fig, axes = plt.subplots(2, 1, figsize=(8, 8), constrained_layout=True)
     monthly_indexed[["passengers_2026"]].plot(kind="bar", ax=axes[0], legend=False)
@@ -134,6 +143,7 @@ def main():
     plt.close(fig)
     print("Analysis outputs and charts generated.")
     print(qa.to_string(index=False))
+
 
 if __name__ == "__main__":
     main()

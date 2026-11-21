@@ -9,6 +9,7 @@ LONG = ROOT / "data" / "curated" / "aai_airport_monthly_long.csv"
 OUT = ROOT / "outputs"
 OUT.mkdir(exist_ok=True)
 
+# Map each extracted dataset back to the original report used to verify it.
 FILES = {
     ("August","passengers"): "Aug2k26Annex3.pdf",
     ("September","passengers"): "Sep2k26Annex_3.pdf",
@@ -17,6 +18,7 @@ FILES = {
 }
 
 def grand_total(pdf_path, page_index):
+    """Read the report's 2026 and 2025 totals from a specified PDF page."""
     with pdfplumber.open(pdf_path) as pdf:
         if page_index < 0 or page_index >= len(pdf.pages):
             raise ValueError(
@@ -26,14 +28,18 @@ def grand_total(pdf_path, page_index):
     matches = [line for line in text.splitlines() if "Grand Total" in line]
     if not matches:
         raise ValueError(f"Grand Total not found: {pdf_path.name}, page {page_index+1}")
+    # The first two numeric values on the final Grand Total line are the
+    # monthly totals for the current and comparison years.
     values = re.findall(r"\d+", matches[-1])
     if len(values) < 2:
         raise ValueError(f"Could not parse Grand Total: {matches[-1]}")
     return int(values[0]), int(values[1])
 
 def main():
+    """Compare extracted airport sums with source totals for every report section."""
     data = pd.read_csv(LONG)
     results = []
+    # Page 1 contains international rows; page 4 contains the domestic grand total.
     for (month, metric), filename in FILES.items():
         for traffic_type, page_index in [("international",0),("domestic",3)]:
             expected_2026, expected_2025 = grand_total(RAW/filename,page_index)
@@ -52,6 +58,8 @@ def main():
             })
     result = pd.DataFrame(results)
     result.to_csv(OUT/"source_reconciliation.csv",index=False)
+    # A mismatch means extraction is incomplete or the source format changed;
+    # fail here rather than letting incorrect totals flow into the database.
     if not result[["match_2026","match_2025"]].all().all():
         raise RuntimeError("Extracted airport totals do not reconcile with AAI source totals.")
     print(f"Source reconciliation passed: {len(result)} section totals matched AAI reports.")

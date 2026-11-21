@@ -12,6 +12,7 @@ from scripts import build_database, validate_source
 
 
 def valid_curated_data():
+    """Return one valid record shared by the database builder tests."""
     return pd.DataFrame([{
         "month": "August",
         "airport_name": "Test Airport",
@@ -27,6 +28,8 @@ def valid_curated_data():
 
 
 class DatabaseBuildTests(unittest.TestCase):
+    """Check input validation, successful builds, and safe replacement behavior."""
+
     def test_build_replaces_database_only_after_success(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
@@ -75,6 +78,8 @@ class DatabaseBuildTests(unittest.TestCase):
 
 
 class PipelineCleanupTests(unittest.TestCase):
+    """Ensure cleanup is limited to stale files and follows successful stages."""
+
     def test_cleanup_removes_only_known_obsolete_outputs(self):
         with tempfile.TemporaryDirectory() as directory:
             output_dir = Path(directory)
@@ -116,6 +121,8 @@ class PipelineCleanupTests(unittest.TestCase):
 
 
 class SourceValidationTests(unittest.TestCase):
+    """Cover source PDF validation errors that are easy to miss in full runs."""
+
     def test_grand_total_rejects_pdf_without_requested_page(self):
         fake_pdf = MagicMock()
         fake_pdf.pages = [MagicMock()]
